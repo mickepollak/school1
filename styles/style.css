@@ -1,7 +1,9 @@
-code {
+pre {
     font-family: jetbrains-mono, monospace;
-    font-size: 10px;
-    background-color:darkgrey;
-    font-color: white;
-
+    font-size: 12px;
+    background-color:#0B3142;
+    color: #ffffff;
+    border:1px solid black;
+    padding: auto;
 }
+
